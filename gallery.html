@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive Truelec Sydney media gallery showing electrical products, switchboard service and residential lighting.">
+  <title>Media Gallery | Truelec Sydney</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="site-topbar"><div class="container topbar-inner"><span>Electrical products and service requests across Greater Sydney</span><a href="tel:+61280001234">Call (02) 8000 1234</a></div></div>
+  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="Truelec Sydney home"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-text"><strong>TRUELEC</strong><small>Sydney electrical</small></span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span></button><nav class="site-nav" id="primary-navigation" aria-label="Primary navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li><li><a class="nav-cta" href="contact.html">Contact</a></li></ul></nav></div></header>
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="page-title"><div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Gallery</nav><p class="eyebrow light">Interactive media page</p><h1 id="page-title">Electrical work, products and outcomes.</h1><p>Select any thumbnail to open a larger version. The lightbox supports Escape to close and Left or Right Arrow keys to move between images.</p></div></section>
+
+    <section class="section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-heading horizontal"><div><p class="eyebrow">Three optimized media files</p><h2 id="gallery-heading">Truelec project gallery</h2></div><p class="lead">Every image is stored locally, compressed for the web and supplied with a meaningful text alternative.</p></div>
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" type="button" data-lightbox data-image="images/truelec-hero.webp" data-alt="Electrician testing a modern residential switchboard in a bright Sydney home" data-caption="Switchboard inspection - a safety-focused residential service concept.">
+            <img src="images/truelec-hero.webp" alt="Electrician testing a modern residential switchboard in a bright Sydney home">
+            <span class="gallery-caption"><strong>Switchboard inspection</strong><small>Select to enlarge</small></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox data-image="images/truelec-products.webp" data-alt="Modern electrical products including Australian power points, switches, circuit protection, LED globes and a smoke alarm" data-caption="Product essentials - a curated selection for the prototype catalogue.">
+            <img src="images/truelec-products.webp" alt="Modern electrical products including Australian power points, switches, circuit protection, LED globes and a smoke alarm">
+            <span class="gallery-caption"><strong>Product essentials</strong><small>Select to enlarge</small></span>
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox data-image="images/truelec-lighting.webp" data-alt="Modern Sydney house with warm facade and pathway lighting at blue hour" data-caption="Exterior lighting - warm, functional illumination for entry and pathway areas.">
+            <img src="images/truelec-lighting.webp" alt="Modern Sydney house with warm facade and pathway lighting at blue hour">
+            <span class="gallery-caption"><strong>Exterior lighting</strong><small>Select to enlarge</small></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" aria-labelledby="media-design-heading"><div class="container split"><div><p class="eyebrow">Media design choices</p><h2 id="media-design-heading">Rich media without a heavy download</h2><p>The original imagery was created for this project and converted to WebP. The three production files total less than one megabyte, supporting quick loading on mobile connections.</p><ul class="check-list"><li>Responsive images use consistent aspect ratios</li><li>Hover effects are also available through keyboard focus</li><li>The modal uses a native dialog element</li><li>Captions remain visible outside the image</li><li>Reduced-motion preferences are respected</li></ul></div><div class="card"><h3>Keyboard instructions</h3><p>Tab to a gallery thumbnail and press Enter or Space. Within the larger view, use Left Arrow and Right Arrow to change images, or press Escape to close.</p><a class="button secondary" href="#gallery-heading">Return to gallery</a></div></div></section>
+    <section class="cta-band" aria-labelledby="gallery-cta-heading"><div class="container cta-inner"><div><h2 id="gallery-cta-heading">Inspired by a lighting or safety project?</h2><p>Use the request form to describe the room, property area or product category.</p></div><a class="button light" href="contact.html?service=general-service">Start a request</a></div></section>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <img id="lightbox-image" src="images/truelec-hero.webp" alt="">
+    <div class="lightbox-footer">
+      <button class="icon-button" type="button" data-lightbox-previous aria-label="Show previous image">←</button>
+      <p id="lightbox-caption">Gallery image</p>
+      <button class="icon-button" type="button" data-lightbox-next aria-label="Show next image">→</button>
+      <button class="icon-button" type="button" data-lightbox-close aria-label="Close enlarged image">×</button>
+    </div>
+  </dialog>
+
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="index.html" aria-label="Truelec Sydney home"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-text"><strong>TRUELEC</strong><small>Sydney electrical</small></span></a><p>Electrical products and service-request information designed for clarity, accessibility and practical household decisions.</p></div><div><h2 class="footer-heading">Explore</h2><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li></ul></div><div><h2 class="footer-heading">Contact</h2><ul class="footer-links"><li><a href="tel:+61280001234">(02) 8000 1234</a></li><li><a href="mailto:hello@truelecsydney.example">hello@truelecsydney.example</a></li><li><a href="contact.html">Service request form</a></li></ul></div></div><div class="footer-bottom"><span>© <span data-year>2026</span> Truelec Sydney</span><span class="prototype-label">ICT726 assessment prototype - no real transactions</span></div></div></footer>
+  <aside class="cookie-banner" data-cookie-banner aria-label="Local storage notice"><p>This prototype uses local storage only to remember that you dismissed this notice. It does not use analytics or advertising cookies.</p><button type="button" data-cookie-accept>Keep essentials only</button></aside>
+</body>
+</html>

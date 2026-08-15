@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Truelec Sydney and test the accessible client-side electrical service request form.">
+  <title>Contact and Service Request | Truelec Sydney</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="site-topbar"><div class="container topbar-inner"><span>Electrical products and service requests across Greater Sydney</span><a href="tel:+61280001234">Call (02) 8000 1234</a></div></div>
+  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="Truelec Sydney home"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-text"><strong>TRUELEC</strong><small>Sydney electrical</small></span></a><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span></button><nav class="site-nav" id="primary-navigation" aria-label="Primary navigation"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li><li><a class="nav-cta" href="contact.html" aria-current="page">Contact</a></li></ul></nav></div></header>
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="page-title"><div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> / Contact</nav><p class="eyebrow light">Contact and request form</p><h1 id="page-title">Tell us what you need.</h1><p>Use the accessible prototype form to request a service or product enquiry. Validation happens in your browser and no information is transmitted.</p></div></section>
+
+    <section class="section alt" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <aside class="contact-panel" aria-labelledby="contact-heading">
+          <p class="eyebrow">Contact Truelec</p>
+          <h2 id="contact-heading">Start with the channel that suits you</h2>
+          <p>These contact details are illustrative for the ICT726 static website prototype.</p>
+          <ul class="contact-list">
+            <li><strong>Phone</strong><a href="tel:+61280001234">(02) 8000 1234</a><span>Monday-Friday, 8:00 am-5:00 pm</span></li>
+            <li><strong>Email</strong><a href="mailto:hello@truelecsydney.example">hello@truelecsydney.example</a><span>Prototype address using the reserved .example domain</span></li>
+            <li><strong>Service area</strong><span>Greater Sydney, New South Wales</span></li>
+          </ul>
+          <h3>Social media prototypes</h3>
+          <div class="social-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></div>
+          <p class="hint">A live business site would replace these platform links with verified Truelec profiles.</p>
+          <div class="privacy-note"><strong>Privacy note:</strong> This form is a front-end demonstration. It does not send, save or share personal information.</div>
+        </aside>
+
+        <section class="contact-panel" aria-labelledby="form-heading">
+          <p class="eyebrow">Service request prototype</p>
+          <h2 id="form-heading">Request details</h2>
+          <p>Required fields are marked with <span aria-hidden="true">*</span><span class="sr-only">an asterisk</span>.</p>
+          <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+          <form id="contact-form">
+            <div class="form-grid two">
+              <div class="field">
+                <label for="full-name">Full name *</label>
+                <input id="full-name" name="full-name" type="text" autocomplete="name" minlength="2" required aria-describedby="full-name-error">
+                <p class="error-message" id="full-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="email">Email address *</label>
+                <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+                <p class="error-message" id="email-error"></p>
+              </div>
+              <div class="field">
+                <label for="phone">Phone number</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9 +()\-]{8,20}" aria-describedby="phone-hint phone-error">
+                <p class="hint" id="phone-hint">Use 8-20 digits and common phone symbols.</p>
+                <p class="error-message" id="phone-error"></p>
+              </div>
+              <div class="field">
+                <label for="suburb">Sydney suburb *</label>
+                <input id="suburb" name="suburb" type="text" autocomplete="address-level2" minlength="2" required aria-describedby="suburb-error">
+                <p class="error-message" id="suburb-error"></p>
+              </div>
+              <div class="field">
+                <label for="service">Enquiry type *</label>
+                <select id="service" name="service" required aria-describedby="service-error">
+                  <option value="">Choose one</option>
+                  <option value="switchboard">Switchboard review</option>
+                  <option value="power-points">Power points and circuits</option>
+                  <option value="lighting">Lighting upgrade</option>
+                  <option value="smoke-alarms">Smoke alarms</option>
+                  <option value="smart-home">Smart home controls</option>
+                  <option value="product-enquiry">Product enquiry</option>
+                  <option value="general-service">General electrical request</option>
+                </select>
+                <p class="error-message" id="service-error"></p>
+              </div>
+              <div class="field">
+                <label for="preferred-date">Preferred date</label>
+                <input id="preferred-date" name="preferred-date" type="date" aria-describedby="preferred-date-hint preferred-date-error">
+                <p class="hint" id="preferred-date-hint">A preference only; no appointment is created.</p>
+                <p class="error-message" id="preferred-date-error"></p>
+              </div>
+              <div class="field full">
+                <label for="message">What would you like help with? *</label>
+                <textarea id="message" name="message" minlength="20" required aria-describedby="message-hint message-error"></textarea>
+                <p class="hint" id="message-hint">Please include at least 20 characters. Do not enter payment or sensitive identity information.</p>
+                <p class="error-message" id="message-error"></p>
+              </div>
+              <div class="field full">
+                <div class="checkbox-field">
+                  <input id="consent" name="consent" type="checkbox" required aria-describedby="consent-error">
+                  <label for="consent">I understand this is an assessment prototype and no real request will be sent. *</label>
+                </div>
+                <p class="error-message" id="consent-error"></p>
+              </div>
+              <div class="full"><button class="button" type="submit">Validate request</button></div>
+            </div>
+          </form>
+        </section>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="form-design-heading"><div class="container narrow"><div class="section-heading"><p class="eyebrow">Accessible error handling</p><h2 id="form-design-heading">What the form demonstrates</h2></div><div class="card-grid two"><article class="card"><h3>Before submission</h3><p>Fields use visible labels, helpful input types, autocomplete tokens, required indicators, patterns and instructions connected through ARIA descriptions.</p></article><article class="card"><h3>After validation</h3><p>Invalid fields receive specific messages and programmatic invalid states. Focus moves to the first error, or to a polite success message when every field passes.</p></article></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="index.html" aria-label="Truelec Sydney home"><span class="brand-mark" aria-hidden="true">T</span><span class="brand-text"><strong>TRUELEC</strong><small>Sydney electrical</small></span></a><p>Electrical products and service-request information designed for clarity, accessibility and practical household decisions.</p></div><div><h2 class="footer-heading">Explore</h2><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="products.html">Products</a></li><li><a href="gallery.html">Gallery</a></li></ul></div><div><h2 class="footer-heading">Contact</h2><ul class="footer-links"><li><a href="tel:+61280001234">(02) 8000 1234</a></li><li><a href="mailto:hello@truelecsydney.example">hello@truelecsydney.example</a></li><li><a href="contact.html">Service request form</a></li></ul></div></div><div class="footer-bottom"><span>© <span data-year>2026</span> Truelec Sydney</span><span class="prototype-label">ICT726 assessment prototype - no real transactions</span></div></div></footer>
+  <aside class="cookie-banner" data-cookie-banner aria-label="Local storage notice"><p>This prototype uses local storage only to remember that you dismissed this notice. It does not use analytics or advertising cookies.</p><button type="button" data-cookie-accept>Keep essentials only</button></aside>
+</body>
+</html>
